@@ -62,33 +62,33 @@
 
 <div align="center">
 <a href="https://www.credly.com/badges/ba5079d6-5069-433c-98c3-65caaaace2bd" style="margin-right: 20px;">
-<img src="./hashicorp-certified-terraform-associate.png" alt="HashiCorp Certified: Terraform Associate" width="100" height="100"></a>
+<img src="./hashicorp-certified-terraform-associate.png" alt="HashiCorp Certified: Terraform Associate" width="110" height="110"></a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.credly.com/badges/8932b5c9-712d-4c55-943b-801e9509928a" style="margin-right: 20px;">
-<img src="./github-foundations.png" alt="GitHub Foundations" width="100" height="100"></a>
+<img src="./github-foundations.png" alt="GitHub Foundations" width="110" height="110"></a>
 <a href="https://www.credly.com/badges/69e9bac6-dff2-4748-aee6-ce89a05589ab" style="margin-right: 20px;">
-<img src="./github-administration.png" alt="GitHub Administration" width="100" height="100"></a>
+<img src="./github-administration.png" alt="GitHub Administration" width="110" height="110"></a>
 <a href="https://www.credly.com/badges/a1441f60-5e8f-4a3a-b621-13928524a993" style="margin-right: 20px;">
-<img src="./github-actions.png" alt="GitHub Actions" width="100" height="100"></a>
+<img src="./github-actions.png" alt="GitHub Actions" width="110" height="110"></a>
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/C519684A242ECCD1?sharingId=B3C1155BC65B52A1" style="margin-right: 20px;">
-<img src="./github-copilot.png" alt="GitHub Copilot" width="100" height="100"></a>
+<img src="./github-copilot.png" alt="GitHub Copilot" width="110" height="110"></a>
 <a href="https://www.credly.com/badges/734b474d-3e13-4595-b1ba-4395056e9902/public_url" style="margin-right: 20px;">
-<img src="github-advanced-security.png" alt="GitHub Advanced Security" width="100" height="100"></a>
+<img src="github-advanced-security.png" alt="GitHub Advanced Security" width="110" height="110"></a>
 </div>
 
 <div align="center">
 <a href="https://www.credly.com/badges/91f7bb44-7111-4c48-9aa0-0d4cc11437c8" style="margin-right: 20px;">
-<img src="./kcna-kubernetes-and-cloud-native-associate.png" alt="KCNA" width="95" height="95"></a>
+<img src="./kcna-kubernetes-and-cloud-native-associate.png" alt="KCNA" width="110" height="110"></a>
 <a href="https://www.credly.com/badges/aedff2c5-6b61-4a2c-9cc1-7b9f8e0ffc52" style="margin-right: 20px;">
-<img src="./kcsa-kubernetes-and-cloud-native-security-associate.png" alt="KCSA" width="90" height="90"></a>
+<img src="./kcsa-kubernetes-and-cloud-native-security-associate.png" alt="KCSA" width="110" height="110"></a>
 <a href="https://www.credly.com/badges/9d63f183-0027-42d7-a824-ddba56a51fe2" style="margin-right: 20px;">
-<img src="./cka-certified-kubernetes-administrator.png" alt="CKA" width="100" height="100"></a>
+<img src="./cka-certified-kubernetes-administrator.png" alt="CKA" width="110" height="110"></a>
 <a href="https://www.credly.com/badges/a6af1bae-c7ff-4440-959d-faa8e90d6ec3" style="margin-right: 20px;">
-<img src="./ckad-certified-kubernetes-application-developer.png" alt="CKAD" width="100" height="100"></a>
+<img src="./ckad-certified-kubernetes-application-developer.png" alt="CKAD" width="110" height="110"></a>
 <a href="https://www.credly.com/badges/bc980418-7b86-4262-9d6c-f1ffb68e81be" style="margin-right: 20px;">
-<img src="./cks-certified-kubernetes-security-specialist.png" alt="CKS" width="95" height="95"></a>
+<img src="./cks-certified-kubernetes-security-specialist.png" alt="CKS" width="110" height="110"></a>
 <a href="https://www.credly.com/badges/ed60be19-2dab-421e-bddf-43f2d43a256c" style="margin-right: 20px;">
-<img src="./kubestronaut.png" alt="CNCF Kubestronaut" width="100" height="100"></a>
+<img src="./kubestronaut.png" alt="CNCF Kubestronaut" width="110" height="110"></a>
 </div>
 
 <!-- <div align="center">
