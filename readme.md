@@ -20,60 +20,44 @@
 ## Licenses & certifications
 
 <div align="center">
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/868E5CEF4FFC0B81?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-expert-badge.png" alt="Multi-Agent AI Solutions Expert" width="90" height="90"></a><br><sub>Multi-Agent AI<br>Solutions Expert</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/4F48A8397F604892?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-expert-badge.png" alt="DevOps Engineer Expert" width="90" height="90"></a><br><sub>DevOps Engineer<br>Expert</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/977678304216884B?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-expert-badge.png" alt="Solutions Architect Expert" width="90" height="90"></a><br><sub>Solutions Architect<br>Expert</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/AB0829F37921442E?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-expert-badge.png" alt="Cybersecurity Architect Expert" width="90" height="90"></a><br><sub>Cybersecurity Architect<br>Expert</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/185BD79D4B1F186B?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-specialty-badge.png" alt="Azure Virtual Desktop Specialty" width="90" height="90"></a><br><sub>Virtual Desktop<br>Specialty</sub>
-</div>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/868E5CEF4FFC0B81?sharingId=B3C1155BC65B52A1">
+<img src="./cert-multi-agent-ai-solutions-expert.png" alt="Multi-Agent AI Solutions Expert" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/4F48A8397F604892?sharingId=B3C1155BC65B52A1">
+<img src="./cert-devops-engineer-expert.png" alt="DevOps Engineer Expert" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/977678304216884B?sharingId=B3C1155BC65B52A1">
+<img src="./cert-solutions-architect-expert.png" alt="Solutions Architect Expert" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/AB0829F37921442E?sharingId=B3C1155BC65B52A1">
+<img src="./cert-cybersecurity-architect-expert.png" alt="Cybersecurity Architect Expert" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/185BD79D4B1F186B?sharingId=B3C1155BC65B52A1">
+<img src="./cert-virtual-desktop-specialty.png" alt="Azure Virtual Desktop Specialty" width="110"></a>
 </div>
 
 <div align="center">
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/AC60B90FD780DE2E?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-associate-badge.png" alt="Azure Administrator Associate" width="90" height="90"></a><br><sub>Azure Administrator<br>Associate</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/BE0BFA3983B667C2?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-associate-badge.png" alt="Azure Network Engineer Associate" width="90" height="90"></a><br><sub>Network Engineer<br>Associate</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/9D7DF5C09F3B647C?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-associate-badge.png" alt="Azure Data Engineer Associate" width="90" height="90"></a><br><sub>Data Engineer<br>Associate</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/F7D70FE59B762680?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-associate-badge.png" alt="Azure Identity and Access Administrator Associate" width="90" height="90"></a><br><sub>Identity &amp; Access<br>Administrator Associate</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/31872132664101B9?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-associate-badge.png" alt="Azure Security Operations Analyst Associate" width="90" height="90"></a><br><sub>Security Operations<br>Analyst Associate</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/82A596ACA31366A7?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-associate-badge.png" alt="Azure Security Engineer Associate" width="90" height="90"></a><br><sub>Security Engineer<br>Associate</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-gb/RomanRabodzei/39463D5C7F7763E5?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-associate-badge.png" alt="Cloud and AI Security Engineer Associate" width="90" height="90"></a><br><sub>Cloud &amp; AI Security<br>Engineer Associate</sub>
-</div>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/AC60B90FD780DE2E?sharingId=B3C1155BC65B52A1">
+<img src="./cert-azure-administrator-associate.png" alt="Azure Administrator Associate" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/BE0BFA3983B667C2?sharingId=B3C1155BC65B52A1">
+<img src="./cert-network-engineer-associate.png" alt="Azure Network Engineer Associate" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/9D7DF5C09F3B647C?sharingId=B3C1155BC65B52A1">
+<img src="./cert-data-engineer-associate.png" alt="Azure Data Engineer Associate" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/F7D70FE59B762680?sharingId=B3C1155BC65B52A1">
+<img src="./cert-identity-access-administrator-associate.png" alt="Azure Identity and Access Administrator Associate" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/31872132664101B9?sharingId=B3C1155BC65B52A1">
+<img src="./cert-security-operations-analyst-associate.png" alt="Azure Security Operations Analyst Associate" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/82A596ACA31366A7?sharingId=B3C1155BC65B52A1">
+<img src="./cert-security-engineer-associate.png" alt="Azure Security Engineer Associate" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-gb/RomanRabodzei/39463D5C7F7763E5?sharingId=B3C1155BC65B52A1">
+<img src="./cert-cloud-ai-security-engineer-associate.png" alt="Cloud and AI Security Engineer Associate" width="110"></a>
 </div>
 
 <div align="center">
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/C1E9CFDD8F78D793?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-associate-badge.png" alt="Azure AI Engineer Associate" width="90" height="90"></a><br><sub>AI Engineer<br>Associate</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-ca/RomanRabodzei/36406E1AA9B5A843?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-associate-badge.png" alt="Azure AI Apps and Agents Developer Associate" width="90" height="90"></a><br><sub>AI Apps &amp; Agents<br>Developer Associate</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-gb/RomanRabodzei/D1C06C2969A63F99?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-associate-badge.png" alt="Azure AI Cloud Developer Associate" width="90" height="90"></a><br><sub>AI Cloud Developer<br>Associate</sub>
-</div>
-<div style="display: inline-block; width: 100px; margin: 0 8px 14px; text-align: center; vertical-align: top;">
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/35BE554A8CED0A35?sharingId=B3C1155BC65B52A1"><img src="./microsoft-certified-associate-badge.png" alt="Machine Learning Operations Engineer Associate" width="90" height="90"></a><br><sub>MLOps Engineer<br>Associate</sub>
-</div>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/C1E9CFDD8F78D793?sharingId=B3C1155BC65B52A1">
+<img src="./cert-ai-engineer-associate.png" alt="Azure AI Engineer Associate" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-ca/RomanRabodzei/36406E1AA9B5A843?sharingId=B3C1155BC65B52A1">
+<img src="./cert-ai-apps-agents-developer-associate.png" alt="Azure AI Apps and Agents Developer Associate" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-gb/RomanRabodzei/D1C06C2969A63F99?sharingId=B3C1155BC65B52A1">
+<img src="./cert-ai-cloud-developer-associate.png" alt="Azure AI Cloud Developer Associate" width="110"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/RomanRabodzei/35BE554A8CED0A35?sharingId=B3C1155BC65B52A1">
+<img src="./cert-mlops-engineer-associate.png" alt="Machine Learning Operations Engineer Associate" width="110"></a>
 </div>
 
 <div align="center">
